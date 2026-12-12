@@ -1,0 +1,359 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>Ebook gratis Berani Bicara</title>
+<meta name="claude:search" content="Landing page ebook gratis Berani Bicara, Berani Bertumbuh. Mockup buku 3D di atas panggung biru gelap dengan halaman isi yang terbuka, formulir nama, email, WhatsApp dan pekerjaan, lalu tombol yang membuka chat WhatsApp untuk meminta ebook. Mirip halaman lead magnet atau opt-in page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: panggung seminar, sorot lampu, yakin dan hangat
+   IDEA buku yang berdiri di panggung di bawah lampu sorot, persis suasana sampulnya
+   PICTURE mockup buku 3D dengan sampul asli, dua halaman isi terbuka di belakangnya, chip angka 7/7/12/30
+   COLOUR navy sampul #1b2160, kuning judul #f7c31e, oranye bab #d9631e, putih
+   TYPE Raleway 900 + Raleway (huruf yang sama dengan ebook)
+   LAYOUT laptop: panggung mockup kiri, judul + formulir kanan; HP: judul, panggung, formulir */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1030);--ink:light-dark(#141a4d,#eef0ff);--soft:light-dark(#545a80,#b3b7da);--navy:#1b2160;--deep:#10143f;--gold:#f7c31e;--or:light-dark(#d9631e,#ff8b45);--tint:light-dark(#f1f2fa,#161a45);--line:light-dark(#d8dbee,#2f3468);--field:light-dark(#fff,#12163d);--ok:light-dark(#0f7a4a,#4fd39a);--err:light-dark(#c4221b,#ff7b72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Raleway,system-ui,sans-serif;font-weight:500;overflow-x:clip}
+img{display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.top{background:var(--deep);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 16px);padding-bottom:16px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.02em}.brand small{display:block;color:var(--gold);font-size:12px;letter-spacing:.08em}
+.top a{color:#fff;font-weight:700;font-size:14px;text-decoration:none;border:1.5px solid #ffffff55;padding:8px 14px;border-radius:99px}
+.hero{display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,56px);row-gap:24px;align-items:start}
+/* panggung */
+
+.stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:28px;padding:56px 16px 20px;background:radial-gradient(70% 60% at 50% 18%,#3a45b8 0%,#1b2160 55%,#10143f 100%);border-radius:28px;overflow:hidden;perspective:1600px}
+.stage::before{content:"";position:absolute;left:50%;top:-10%;width:70%;height:90%;transform:translateX(-50%);background:linear-gradient(#ffffff26,#ffffff00 80%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);pointer-events:none}
+.floor{position:absolute;left:8%;right:8%;bottom:118px;height:46px;border-radius:50%;background:radial-gradient(#000a,#0000 70%)}
+.scene{position:relative;width:min(54%,290px);aspect-ratio:827/1170;margin-bottom:12px}
+.pg{position:absolute;inset:4% 0 0 0;width:92%;border-radius:4px;box-shadow:0 18px 40px #0007;background:#fff}
+.pg img{width:100%;border-radius:4px}
+.pg.a{transform:translate(-46%,6%) rotate(-11deg)}
+.pg.b{transform:translate(52%,4%) rotate(9deg)}
+.book{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(4deg);animation:float 6s ease-in-out infinite}
+.book .front{position:absolute;inset:0;border-radius:2px 6px 6px 2px;overflow:hidden;box-shadow:24px 30px 50px #000a;transform:translateZ(14px)}
+.book .front img{width:100%;height:100%;object-fit:cover}
+.book .front::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#ffffff00 0 6%,#ffffff40 9%,#ffffff00 14%,#ffffff00 60%,#ffffff1c 80%,#ffffff00)}
+.book .spine{position:absolute;top:0;left:0;width:28px;height:100%;background:linear-gradient(90deg,#0b0e33,#232a7a);transform:rotateY(-90deg) translateZ(14px) translateX(-14px);transform-origin:left}
+.book .edge{position:absolute;top:1%;right:0;width:28px;height:98%;background:repeating-linear-gradient(90deg,#f4f4f8 0 2px,#d9dbe8 2px 3px);transform:rotateY(90deg) translateZ(-14px) translateX(14px);transform-origin:right}
+@keyframes float{50%{transform:rotateY(-20deg) rotateX(4deg) translateY(-10px)}}
+.chips{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;max-width:520px}
+.chip{background:#ffffff14;border:1px solid #ffffff2e;backdrop-filter:blur(6px);color:#fff;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;line-height:1.2}
+.chip b{display:block;color:var(--gold);font-size:22px;font-weight:900}
+.free{position:absolute;top:22px;right:22px;background:var(--gold);color:var(--navy);font-weight:900;border-radius:50%;width:84px;height:84px;display:grid;place-items:center;text-align:center;line-height:1.05;font-size:15px;transform:rotate(12deg);box-shadow:0 8px 20px #0005}
+/* teks dan formulir */
+.tag{display:inline-block;border:1.5px solid var(--or);color:var(--or);border-radius:99px;padding:4px 12px;font-size:13px;font-weight:800}
+h1{font-size:clamp(36px,4.4vw,52px);line-height:1.04;letter-spacing:-.02em;margin:12px 0 12px;font-weight:900}
+h1 span{color:var(--or)}
+.lead{font-size:17px;color:var(--soft);margin:0 0 20px;max-width:52ch}
+.card{border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.4vw,26px);background:var(--bg);box-shadow:0 12px 32px #1b216014}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.f{margin-bottom:14px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input[type=text],input[type=email],input[type=tel],select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--field);color:var(--ink);outline:none;min-height:48px}
+input:focus,select:focus{border-color:var(--navy);box-shadow:0 0 0 3px color-mix(in srgb,#3a45b8 25%,transparent)}
+.bad input,.bad select{border-color:var(--err)}.good input{border-color:var(--ok)}
+.msg{font-size:13px;margin-top:5px}
+.bad .msg{color:var(--err)}.good .msg{color:var(--ok)}
+.msg button{font:inherit;color:var(--or);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;font-weight:800}
+.wa{display:flex;border:1.5px solid var(--line);border-radius:12px;background:var(--field);overflow:hidden}
+.wa span{padding:12px 8px 12px 14px;color:var(--soft);font-weight:700;white-space:nowrap}
+.wa input{border:0!important;box-shadow:none!important;padding-left:2px}
+.bad .wa{border-color:var(--err)}.good .wa{border-color:var(--ok)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);margin:4px 0 16px;font-weight:500}
+.consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--navy);flex:none}
+.btn{display:flex;width:100%;justify-content:center;align-items:center;gap:10px;font:inherit;font-weight:900;font-size:17px;padding:15px 20px;border:0;border-radius:14px;cursor:pointer;text-decoration:none;min-height:54px}
+.go{background:var(--gold);color:var(--navy)}.go:hover{filter:brightness(1.05)}
+.dl{background:#1fa855;color:#fff;font-size:18px}.dl:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.65;cursor:wait}
+.note{font-size:13px;color:var(--soft);margin:12px 0 0;text-align:center}
+.checks{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:center;font-weight:700}
+.tick{width:26px;height:26px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}
+.done h2{font-size:28px;line-height:1.1;margin:0 0 12px;font-weight:900}
+.hp{position:absolute;left:-9999px}
+.spin{width:18px;height:18px;border:3px solid #1b216044;border-top-color:var(--navy);border-radius:50%;animation:r .8s linear infinite}
+@keyframes r{to{transform:rotate(1turn)}}
+/* bagian bawah */
+.sec h2{font-size:clamp(28px,3.2vw,38px);letter-spacing:-.02em;line-height:1.1;margin:0 0 8px;font-weight:900}
+.sub{color:var(--soft);margin:0 0 24px;max-width:62ch}
+.peek{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.peek figure{margin:0;flex:0 0 min(230px,62vw);scroll-snap-align:start}
+.peek img{width:100%;border-radius:8px;border:1px solid var(--line);box-shadow:0 10px 24px #1b21601c;background:#fff}
+.peek figcaption{font-size:14px;font-weight:700;margin-top:10px}
+.peek figcaption span{display:block;color:var(--soft);font-weight:500}
+.navbtn{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.navbtn button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.chap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.ch{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:var(--tint);border-radius:16px;padding:16px 18px}
+.ch b{background:var(--navy);color:#fff;border-radius:8px;padding:4px 9px;font-size:13px;font-weight:900;white-space:nowrap}
+.ch h3{margin:0;font-size:17px;line-height:1.3}
+.ch p{margin:4px 0 0;font-size:14px;color:var(--or);font-weight:700}
+.author{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.author img{width:100%;border-radius:20px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.st{background:var(--navy);color:#fff;border-radius:14px;padding:14px}
+.st b{display:block;color:var(--gold);font-size:28px;font-weight:900;line-height:1}
+.st span{font-size:13px;line-height:1.3;display:block;margin-top:6px}
+.cta{background:var(--deep);color:#fff;text-align:left}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{margin:0;font-size:clamp(24px,3vw,34px);font-weight:900;line-height:1.15}
+.cta h2 span{color:var(--gold)}
+.cta a{background:var(--gold);color:var(--navy);font-weight:900;text-decoration:none;padding:15px 24px;border-radius:14px;white-space:nowrap}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(min-width:901px){.intro{grid-column:2;grid-row:1}.stage{grid-column:1;grid-row:1/3;position:sticky;top:16px}.formcol{grid-column:2;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.book,.spin{animation:none}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.intro{order:1}.stage{order:2;}.formcol{order:3}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}.stage{border-radius:20px;padding-top:40px}.scene{width:56%}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.floor{bottom:150px}.top a{display:none}.free{width:68px;height:68px;font-size:13px;top:14px;right:14px}.chip{padding:6px 10px;font-size:12px}.chip b{font-size:18px}.author{grid-template-columns:minmax(0,1fr)}.author img{max-width:240px}}
+</style>
+<meta property="og:title" content="Ebook gratis: Berani Bicara, Berani Bertumbuh"><meta property="og:description" content="Panduan praktik public speaking untuk pemula dari Coach Ronal Hutagalung. 7 bab, 7 latihan panggung, rencana latihan 30 hari."><meta property="og:image" content="https://ebook.ronalhutagalung.id/beranibicara/img/og.jpg"><meta property="og:type" content="website"><meta name="description" content="Ebook gratis Berani Bicara, Berani Bertumbuh. Panduan praktik public speaking untuk pemula."></head><body>
+
+<header class="band top">
+  <div class="wrap">
+    <div class="brand">RONAL HUTAGALUNG<small>RHLC · PUBLIC SPEAKING FOR LEADERS</small></div>
+    <a href="#form">Ambil ebook</a>
+  </div>
+</header>
+
+<main class="band" style="padding-top:clamp(20px,3vw,40px)">
+  <div class="wrap hero">
+    <div class="intro">
+      <span class="tag">Ebook gratis · 81 halaman</span>
+      <h1>Berani Bicara, <span>Berani Bertumbuh</span></h1>
+      <p class="lead">Panduan praktik public speaking untuk pemula: memahami cara bicara di depan orang, mengubah grogi jadi tenaga, dan memakai suaramu untuk bertumbuh.</p>
+    </div>
+
+    <div class="stage" aria-label="Mockup ebook Berani Bicara, Berani Bertumbuh">
+      <div class="floor"></div>
+      <div class="scene">
+        <div class="pg a"><img src="img/p-07.jpg" alt="" loading="lazy"></div>
+        <div class="pg b"><img src="img/p-43.jpg" alt="" loading="lazy"></div>
+        <div class="book">
+          <div class="spine"></div><div class="edge"></div>
+          <div class="front"><img src="img/cover.jpg" alt="Sampul ebook Berani Bicara, Berani Bertumbuh"></div>
+        </div>
+      </div>
+      <div class="free">GRATIS<br>PDF</div>
+      <div class="chips">
+        <div class="chip"><b>7</b>bab bertahap</div>
+        <div class="chip"><b>7</b>latihan panggung</div>
+        <div class="chip"><b>12</b>template naskah</div>
+        <div class="chip"><b>30</b>hari rencana latihan</div>
+      </div>
+    </div>
+
+    <div class="formcol" id="form">
+      <div class="card" id="formCard">
+        <form id="leadForm" novalidate>
+          <div class="f" id="f-name">
+            <label for="name">Nama lengkap</label>
+            <input type="text" id="name" autocomplete="name" placeholder="Contoh: Siti Rahmawati">
+            <div class="msg"></div>
+          </div>
+          <div class="row">
+            <div class="f" id="f-email">
+              <label for="email">Email</label>
+              <input type="email" id="email" autocomplete="email" inputmode="email" placeholder="nama@gmail.com">
+              <div class="msg"></div>
+            </div>
+            <div class="f" id="f-wa">
+              <label for="wa">Nomor WhatsApp</label>
+              <div class="wa"><span>+62</span><input type="tel" id="wa" inputmode="numeric" autocomplete="tel-national" placeholder="812 3456 7890"></div>
+              <div class="msg"></div>
+            </div>
+          </div>
+          <div class="f" id="f-job">
+            <label for="job">Pekerjaan</label>
+            <select id="job">
+              <option value="">Pilih pekerjaan</option>
+              <option>Guru / Dosen</option><option>Pelajar / Mahasiswa</option><option>Karyawan swasta</option>
+              <option>ASN / PNS</option><option>Pengusaha / UMKM</option><option>Pemimpin organisasi</option>
+              <option>Profesional (dokter, pengacara, dll.)</option><option>Lainnya</option>
+            </select>
+            <input type="text" id="jobOther" placeholder="Tulis pekerjaan kamu" hidden style="margin-top:8px">
+            <div class="msg"></div>
+          </div>
+          <input class="hp" type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent" id="f-consent"><input type="checkbox" id="consent"> <span>Aku setuju data ini disimpan dan aku boleh dihubungi lewat email atau WhatsApp tentang materi dan pelatihan RHLC.</span></label>
+          <button class="btn go" id="submitBtn" type="submit">Lanjut ke WhatsApp</button>
+          <p class="note">Ebook dikirim lewat chat WhatsApp. Data kamu tidak dibagikan ke pihak lain.</p>
+        </form>
+      </div>
+      <div class="card done" id="doneCard" hidden>
+        <h2 id="doneTitle">Satu langkah lagi</h2>
+        <ul class="checks">
+          <li><span class="tick">✓</span><span id="ckEmail">Email aktif</span></li>
+          <li><span class="tick">✓</span><span id="ckWa">Nomor WhatsApp valid</span></li>
+        </ul>
+        <a class="btn dl" id="dlBtn" href="#" rel="noopener">Kirim pesan ke WhatsApp Ronal</a>
+        <p class="note" id="afterDl">WhatsApp akan terbuka dengan pesan yang sudah terisi. Tinggal tekan kirim, ebook-nya aku balas lewat chat.</p>
+      </div>
+      <p class="note" id="demoNote" hidden>Mode demo: server belum disambungkan, jadi data belum tersimpan ke Google Drive.</p>
+    </div>
+  </div>
+</main>
+
+<section class="band sec" style="background:var(--tint)">
+  <div class="wrap">
+    <h2>Intip isinya</h2>
+    <p class="sub">Ini buku latihan, bukan buku bacaan. Setiap bab ditutup dengan latihan panggung yang kamu kerjakan dengan suara keras.</p>
+    <div class="peek" id="peek">
+      <figure><img src="img/p-07.jpg" alt="Halaman pembuka Bab 1" loading="lazy"><figcaption>Bab 1<span>Keterampilan bertumbuh, bukan bakat lahir</span></figcaption></figure>
+      <figure><img src="img/p-18.jpg" alt="Halaman Bab 2 tentang grogi" loading="lazy"><figcaption>Bab 2<span>Kenapa lututmu gemetar?</span></figcaption></figure>
+      <figure><img src="img/p-43.jpg" alt="Halaman Latihan Panggung 4" loading="lazy"><figcaption>Latihan Panggung 4<span>Naskah 3 menit</span></figcaption></figure>
+      <figure><img src="img/p-72.jpg" alt="Halaman rencana latihan 30 hari" loading="lazy"><figcaption>Bab 7<span>Rencana latihan 30 hari</span></figcaption></figure>
+      <figure><img src="img/p-76.jpg" alt="Halaman lembar kerja" loading="lazy"><figcaption>Bonus<span>Lembar kerja, cetak dan isi</span></figcaption></figure>
+    </div>
+    <div class="navbtn"><button type="button" id="pv" aria-label="Sebelumnya">←</button><button type="button" id="nx" aria-label="Berikutnya">→</button></div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2>7 bab, dari nol sampai panggung nyata</h2>
+    <p class="sub">Disusun berurutan. Tiap bab adalah anak tangga untuk bab berikutnya.</p>
+    <div class="chap">
+      <div class="ch"><b>BAB 1</b><div><h3>Public Speaking: Keterampilan Bertumbuh, Bukan Bakat Lahir</h3><p>Latihan: Rekaman hari pertama</p></div></div>
+      <div class="ch"><b>BAB 2</b><div><h3>Grogi Itu Normal: Ubah Takut Jadi Tenaga</h3><p>Latihan: 60 detik tanpa kabur</p></div></div>
+      <div class="ch"><b>BAB 3</b><div><h3>Kenali Pendengar dan Tujuanmu</h3><p>Latihan: Kartu kenali pendengar</p></div></div>
+      <div class="ch"><b>BAB 4</b><div><h3>Menyusun Isi: Pembuka, Isi, Penutup</h3><p>Latihan: Naskah 3 menit</p></div></div>
+      <div class="ch"><b>BAB 5</b><div><h3>Suara dan Tubuh: Cara Membawakan</h3><p>Latihan: Tiga kecepatan dan rekaman tanpa suara</p></div></div>
+      <div class="ch"><b>BAB 6</b><div><h3>Cerita dan Contoh yang Nempel</h3><p>Latihan: Cerita 90 detik</p></div></div>
+      <div class="ch"><b>BAB 7</b><div><h3>Panggung Nyata: Situasi Tak Terduga dan Rencana 30 Hari</h3><p>Bonus: Lembar kerja cetak dan isi</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" style="background:var(--tint)">
+  <div class="wrap author">
+    <img src="img/author.jpg" alt="Coach Ronal Hutagalung saat melatih" loading="lazy">
+    <div>
+      <h2>Ditulis oleh Ronal Hutagalung &amp; Tim RHLC</h2>
+      <p class="sub" style="margin-bottom:0">Coach Ronal adalah trainer dan coach nasional di bidang pengembangan diri, kepemimpinan, dan public speaking, pendiri RHLC di Gorontalo. Isi ebook ini diambil dari materi kelas public speaking RHLC dan diperkuat penelitian yang sumbernya dicantumkan di akhir setiap bab.</p>
+      <div class="stats">
+        <div class="st"><b>200+</b><span>instansi pemerintah dan swasta dilatih</span></div>
+        <div class="st"><b>10+</b><span>kota, dari Padang sampai Jayapura</span></div>
+        <div class="st"><b>5</b><span>buku tentang prestasi, kepemimpinan, dan coaching</span></div>
+        <div class="st"><b>9</b><span>sertifikasi pelatihan dan komunikasi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>Mulai latihan bicara hari ini.<br><span>Ebook-nya gratis.</span></h2>
+    <a href="#form">Ambil ebook sekarang</a>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap"><span>© 2026 RHLC · Ronal Hutagalung Learning Center · Gorontalo</span><span>WhatsApp 0821-1000-0650 · Instagram @RonalHutagalung</span></div>
+</footer>
+
+<script>
+{
+/* ===== PENGATURAN =====
+   SCRIPT_URL: tempel URL Web App dari Google Apps Script (berakhiran /exec).
+   Kosong = mode demo. */
+const CONFIG = {
+  SCRIPT_URL: '',
+  WA_NUMBER: '6282110000650', // nomor WhatsApp Ronal (0821 1000 0650)
+  EBOOK: 'Berani Bicara, Berani Bertumbuh'
+};
+
+const $ = id => document.getElementById(id);
+const DOMAINS = ['gmail.com','yahoo.com','yahoo.co.id','hotmail.com','outlook.com','icloud.com','ymail.com','live.com'];
+let source = 'langsung';
+try {
+  const q = new URLSearchParams(location.search);
+  source = q.get('src') || q.get('utm_source') || (document.referrer.includes('facebook') ? 'facebook' : document.referrer.includes('instagram') ? 'instagram' : document.referrer.includes('whatsapp') ? 'whatsapp' : 'langsung');
+} catch(e) {}
+
+function setState(fid, ok, text, html){
+  const box = $(fid), m = box.querySelector('.msg');
+  box.classList.toggle('bad', ok === false); box.classList.toggle('good', ok === true);
+  if (html) m.innerHTML = html; else m.textContent = text || '';
+}
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length];}
+function typo(domain){for(const d of DOMAINS){const x=lev(domain,d);if(x>0&&x<=2)return d;}return null;}
+function normWa(raw){
+  let n = String(raw).replace(/\D/g,'');
+  if (n.startsWith('62')) n = n.slice(2);
+  if (n.startsWith('0')) n = n.slice(1);
+  if (!/^8\d{8,11}$/.test(n)) return null;
+  return '62' + n;
+}
+
+function checkName(){const v=$('name').value.trim();if(v.length<3||!/[a-zA-Z]/.test(v)){setState('f-name',false,'Tulis nama lengkap kamu.');return null;}setState('f-name',true,'');return v;}
+function checkEmail(){
+  const v=$('email').value.trim().toLowerCase();
+  if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(v)){setState('f-email',false,'Format email belum benar. Contoh: nama@gmail.com');return null;}
+  const [u,dom]=v.split('@'), s=typo(dom);
+  if(s){setState('f-email',false,'',`Maksudnya <button type="button" id="fix">${u.replace(/[<>&"']/g,'')}@${s}</button>?`);$('fix').onclick=()=>{$('email').value=u+'@'+s;checkEmail();};return null;}
+  setState('f-email',true,'Format email benar');return v;
+}
+function checkWa(){const n=normWa($('wa').value);if(!n){setState('f-wa',false,'Nomor belum valid. Contoh: 0812 3456 7890');return null;}setState('f-wa',true,'Format nomor benar');return n;}
+function checkJob(){let v=$('job').value;if(v==='Lainnya')v=$('jobOther').value.trim();if(!v){setState('f-job',false,'Pilih atau tulis pekerjaan kamu.');return null;}setState('f-job',true,'');return v;}
+
+$('name').addEventListener('blur',checkName);
+$('email').addEventListener('blur',checkEmail);
+$('wa').addEventListener('blur',checkWa);
+$('job').addEventListener('change',()=>{$('jobOther').hidden=$('job').value!=='Lainnya';if($('job').value!=='Lainnya')checkJob();});
+
+let leadId = null;
+$('leadForm').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const name=checkName(), email=checkEmail(), wa=checkWa(), job=checkJob();
+  const consent=$('consent').checked;
+  $('f-consent').style.color = consent ? '' : 'var(--err)';
+  if(!name||!email||!wa||!job||!consent) return;
+  const btn=$('submitBtn');
+  btn.disabled=true; btn.innerHTML='<span class="spin"></span> Memeriksa email &amp; WhatsApp…';
+  const payload={action:'register',name,email,whatsapp:wa,job,consent,source,website:$('website').value};
+  try{
+    let res;
+    if(!CONFIG.SCRIPT_URL){
+      await new Promise(r=>setTimeout(r,600));
+      res={ok:true,leadId:Math.random().toString(36).slice(2,8).toUpperCase(),emailCheck:'Format email benar',waCheck:'Format nomor WhatsApp benar'};
+    } else {
+      const r=await fetch(CONFIG.SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
+      res=await r.json();
+    }
+    if(!res.ok){
+      if(res.field==='email')setState('f-email',false,res.message);
+      else if(res.field==='whatsapp')setState('f-wa',false,res.message);
+      else setState('f-name',false,res.message||'Gagal menyimpan. Coba lagi.');
+      return;
+    }
+    leadId=res.leadId;
+    $('ckEmail').textContent=res.emailCheck||'Email aktif';
+    $('ckWa').textContent=res.waCheck||'Nomor WhatsApp valid';
+    const text='Halo Pak Ronal, saya mau ebook "'+CONFIG.EBOOK+'".\n\nNama: '+name+'\nEmail: '+email+'\nPekerjaan: '+job+'\nKode: '+leadId;
+    $('dlBtn').href='https://wa.me/'+CONFIG.WA_NUMBER+'?text='+encodeURIComponent(text);
+    $('doneTitle').textContent='Satu langkah lagi, '+name.split(' ')[0];
+    $('leadForm').parentElement.hidden=true; $('doneCard').hidden=false;
+  }catch(e){
+    setState('f-name',false,'Koneksi terputus. Periksa internet lalu coba lagi.');
+  }finally{
+    btn.disabled=false; btn.textContent='Lanjut ke WhatsApp';
+  }
+});
+
+const pk=$('peek');const step=()=>pk.querySelector('figure').offsetWidth+16;
+$('pv').addEventListener('click',()=>pk.scrollBy({left:-step(),behavior:'smooth'}));
+$('nx').addEventListener('click',()=>pk.scrollBy({left:step(),behavior:'smooth'}));
+pk.tabIndex=0;pk.addEventListener('keydown',e=>{if(e.key==='ArrowRight')pk.scrollBy({left:step()});if(e.key==='ArrowLeft')pk.scrollBy({left:-step()});});
+
+$('dlBtn').addEventListener('click', () => {
+  $('afterDl').textContent='Sudah terkirim? Ebook-nya akan aku balas di chat WhatsApp.';
+  if(CONFIG.SCRIPT_URL&&leadId){try{fetch(CONFIG.SCRIPT_URL,{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'download',leadId})});}catch(e){}}
+});
+}
+</script>
+</body></html>

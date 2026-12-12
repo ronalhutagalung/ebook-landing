@@ -1,0 +1,14 @@
+ebook.ronalhutagalung.id {
+	root * /var/www/ebook
+	encode gzip
+	redir / /beranibicara/ 302
+	redir /beranibicara /beranibicara/ 301
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		X-Frame-Options "SAMEORIGIN"
+		-Server
+	}
+	file_server
+}
