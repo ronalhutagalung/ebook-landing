@@ -2,8 +2,8 @@ ebook.ronalhutagalung.id {
 	root * /var/www/ebook
 	encode gzip
 	redir / /beranibicara/ 302
-	redir /beranibicara /beranibicara/ 301
-	redir /tanyabos /tanyabos/ 301
+	redir /beranibicara /beranibicara/?{query} 301
+	redir /tanyabos /tanyabos/?{query} 301
 	header {
 		Strict-Transport-Security "max-age=31536000"
 		X-Content-Type-Options "nosniff"
