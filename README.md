@@ -1,5 +1,9 @@
 # Landing page ebook RHLC
 
-Halaman: https://ebook.ronalhutagalung.id/beranibicara/
+Halaman:
+- https://ebook.ronalhutagalung.id/beranibicara/ (Berani Bicara, Berani Bertumbuh)
+- https://ebook.ronalhutagalung.id/tanyabos/ (Kalau Semua Harus Tanya Bos)
+
+Semua halaman memakai satu server Google Apps Script "Server Ebook RHLC". Tiap ebook mengirim kode `ebook` (mis. `tanyabos`), dan server menyimpannya ke spreadsheet ebook itu di folder Drive "Database Ebook RHLC".
 
 File halaman ada di `site/`. VPS mengambil perubahan dari repo ini otomatis tiap 10 menit.
