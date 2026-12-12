@@ -281,7 +281,7 @@ function setState(fid, ok, text, html){
   if (html) m.innerHTML = html; else m.textContent = text || '';
 }
 function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length];}
-function typo(domain){for(const d of DOMAINS){const x=lev(domain,d);if(x>0&&x<=2)return d;}return null;}
+function typo(domain){if(DOMAINS.includes(domain))return null;for(const d of DOMAINS){const x=lev(domain,d);if(x>0&&x<=2)return d;}return null;}
 function normWa(raw){
   let n = String(raw).replace(/\D/g,'');
   if (n.startsWith('62')) n = n.slice(2);
@@ -295,7 +295,7 @@ function checkEmail(){
   const v=$('email').value.trim().toLowerCase();
   if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(v)){setState('f-email',false,'Format email belum benar. Contoh: nama@gmail.com');return null;}
   const [u,dom]=v.split('@'), s=typo(dom);
-  if(s){setState('f-email',false,'',`Maksudnya <button type="button" id="fix">${u.replace(/[<>&"']/g,'')}@${s}</button>?`);$('fix').onclick=()=>{$('email').value=u+'@'+s;checkEmail();};return null;}
+  if(s){setState('f-email',null,'',`Maksudnya <button type="button" id="fix">${u.replace(/[<>&"']/g,'')}@${s}</button>?`);$('fix').onclick=()=>{$('email').value=u+'@'+s;checkEmail();};return v;}
   setState('f-email',true,'Format email benar');return v;
 }
 function checkWa(){const n=normWa($('wa').value);if(!n){setState('f-wa',false,'Nomor belum valid. Contoh: 0812 3456 7890');return null;}setState('f-wa',true,'Format nomor benar');return n;}
