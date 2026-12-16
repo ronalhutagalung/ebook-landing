@@ -98,9 +98,10 @@ const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const tunggu=ms=>new Promise(r=>setTimeout(r,ms));
 /* Pemanggilan server, otomatis mencoba lagi saat sinyal putus */
 const SERVER='https://script.google.com/macros/s/AKfycbwkyi-XzR47WHVocptw4erm7rgqAGGjXhFUiT9qtpPeswRN9boNb1hS9suZDRl7-iebxg/exec';
-const lewatWeb=async(f,a)=>{const r=await fetch(SERVER,{method:'POST',credentials:'omit',keepalive:f=='langgar',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({f,a}),signal:AbortSignal.timeout?AbortSignal.timeout(30000):undefined}),j=await r.json();if(j.err)throw Error(j.err);return j.v};
+const batas=ms=>{const c=new AbortController;setTimeout(()=>c.abort(),ms);return c.signal};
+const lewatWeb=async(f,a)=>{const r=await fetch(SERVER,{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({f,a}),signal:batas(f=='langgar'?8000:25000)}),j=await r.json();if(j.err)throw Error(j.err);return j.v};
 const sekali=(f,a)=>window.SERVER_DEMO?new Promise((ok,no)=>setTimeout(()=>{try{ok(JSON.parse(JSON.stringify(window.SERVER_DEMO[f](...a))))}catch(e){no(e)}},180)):window.google?.script?.run?new Promise((ok,no)=>google.script.run.withSuccessHandler(ok).withFailureHandler(no)[f](...a)):lewatWeb(f,a);
-async function api(f,...a){let e;for(let i=0;i<5;i++){try{return await sekali(f,a)}catch(x){e=x;if(/SESI_DOSEN/.test(x.message||x))throw x;await tunggu(800*2**i*(.6+Math.random()*.8))}}throw e}
+async function api(f,...a){let e;for(let i=0;i<(f=='langgar'?3:5);i++){try{return await sekali(f,a)}catch(x){e=x;if(/SESI_DOSEN/.test(x.message||x))throw x;await tunggu(800*2**i*(.6+Math.random()*.8))}}throw e}
 let dev;try{dev=localStorage.getItem('dev');if(!dev)localStorage.setItem('dev',dev=Math.random().toString(36).slice(2)+Date.now().toString(36))}catch(e){}
 dev=dev||'x'+Math.random().toString(36).slice(2);
 let info={durasi:20,jumlah:10},U=null,kunciLayar=null;
